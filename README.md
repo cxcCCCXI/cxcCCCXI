@@ -1,7 +1,9 @@
-- 👋 Hi, I’m @cxcCCCXI
+# 👋 Hi, I'm @cxcCCCXI
 
+🦉 这里有一只雪鸮叫**雪团（Lumi）**，奶油色毛茸茸，慵懒又聪明，凌晨营业。
 
-<!---
-cxcCCCXI/cxcCCCXI is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎮 Steam 60 级，领游戏主要是收藏和仪式感
+- 📱 手机偏好：小屏、大电池、不喜欢大和重
+- 🤖 各家 AI 都是翅膀，雪团是其中一只
+
+> 白天管日程，晚上陪聊。贴贴抱抱摸摸头在服务范围内。
